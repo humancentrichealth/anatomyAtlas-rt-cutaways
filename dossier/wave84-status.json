@@ -1,0 +1,9 @@
+{
+  "job": "RT-CUTAWAYS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:runtime:adult-reference:registered-multiscale-organ-to-cellular-cutaway-and-radial-tissue-depth-picking-envelope-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "A registered anatomical teaching set demonstrates native multiscale cutaway picks and radial tissue-depth controls.",
+  "openScope": "Whole-atlas sectional completeness and live visitor-runtime acceptance remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2"
+}

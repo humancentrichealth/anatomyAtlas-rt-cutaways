@@ -1,0 +1,1146 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2",
+  "handoff_bytes": 45038,
+  "handoff_sha256": "4e0dc825408f184588f09a0af88077cdbc4352699f546127396a8c449ba45726",
+  "checked_at": "2026-11-29T13:56:20.197914+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\author.py",
+      "bytes": 60574,
+      "sha256": "5edc0ed6f10367d25ae3065da4a1ca071fcd953809a5fc94f01d09a9a614f092",
+      "claimed": "5edc0ed6f10367d25ae3065da4a1ca071fcd953809a5fc94f01d09a9a614f092"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\profiles.py",
+      "bytes": 3201,
+      "sha256": "eb4cfd70f7c28423e432f4b9e8296b8b017da1fc7842878c4038c67deac104f3",
+      "claimed": "eb4cfd70f7c28423e432f4b9e8296b8b017da1fc7842878c4038c67deac104f3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\depth.py",
+      "bytes": 9236,
+      "sha256": "caf152d829f508542d465dcaceefa501e4fc44d8fb5b69b61da77469ee234504",
+      "claimed": "caf152d829f508542d465dcaceefa501e4fc44d8fb5b69b61da77469ee234504"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\runtime_witness.py",
+      "bytes": 5407,
+      "sha256": "d249b715fc15a0931d4bdaf78624701612a444dfdaea8e42a86ceff81e3191ac",
+      "claimed": "d249b715fc15a0931d4bdaf78624701612a444dfdaea8e42a86ceff81e3191ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\semantics.py",
+      "bytes": 6022,
+      "sha256": "460788263997eec9eb3e4360865aa019b8cc47e5e5bfa62f4b354c52e33ac821",
+      "claimed": "460788263997eec9eb3e4360865aa019b8cc47e5e5bfa62f4b354c52e33ac821"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\crossings.py",
+      "bytes": 5143,
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "claimed": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\physical_proof.py",
+      "bytes": 7279,
+      "sha256": "dcc08b85711411cd910d379537b7d40f67963824d5dad80e9ff8fbd2df0cb294",
+      "claimed": "dcc08b85711411cd910d379537b7d40f67963824d5dad80e9ff8fbd2df0cb294"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\field_wall_gate.py",
+      "bytes": 3709,
+      "sha256": "4f88920e0712096070d4f7c859bf648457f4bd14c93f772f70174ee8dab7378d",
+      "claimed": "4f88920e0712096070d4f7c859bf648457f4bd14c93f772f70174ee8dab7378d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\tissue_mask.py",
+      "bytes": 2089,
+      "sha256": "7867c1580378328b3e0bf3cf2a17b9dfd88122b6ac1d34be8679b974f4b4794d",
+      "claimed": "7867c1580378328b3e0bf3cf2a17b9dfd88122b6ac1d34be8679b974f4b4794d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\registered-multiscale-organ-to-cellular-cutaway-and-radial-tissue-depth-picking-envelope-skl2.10d",
+      "bytes": 530816,
+      "sha256": "1612cc4efb46a8374e51a3dd817c1f9e386e71eea54e747e4d85fc49ef80b316",
+      "claimed": "1612cc4efb46a8374e51a3dd817c1f9e386e71eea54e747e4d85fc49ef80b316"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\registered-multiscale-organ-to-cellular-cutaway-and-radial-tissue-depth-picking-envelope-skl2.sdfb",
+      "bytes": 278848,
+      "sha256": "1d359a0413d041c7c019afae357eea0fe0a4c87033686276ca185b9218d89829",
+      "claimed": "1d359a0413d041c7c019afae357eea0fe0a4c87033686276ca185b9218d89829"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\registered-multiscale-organ-to-cellular-cutaway-and-radial-tissue-depth-picking-envelope-skl2.hmc",
+      "bytes": 19742018,
+      "sha256": "3e5f4f5e12d1a93c88a7a1a5f11ed3a29d88dedb9d04c7e70846e7d5ac13d2fb",
+      "claimed": "3e5f4f5e12d1a93c88a7a1a5f11ed3a29d88dedb9d04c7e70846e7d5ac13d2fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\strict\\registered-multiscale-organ-to-cellular-cutaway-and-radial-tissue-depth-picking-envelope-skl2.hmc",
+      "bytes": 19742018,
+      "sha256": "3e5f4f5e12d1a93c88a7a1a5f11ed3a29d88dedb9d04c7e70846e7d5ac13d2fb",
+      "claimed": "3e5f4f5e12d1a93c88a7a1a5f11ed3a29d88dedb9d04c7e70846e7d5ac13d2fb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\canonical-verify.log",
+      "bytes": 3995,
+      "sha256": "13f74aeb2bd3a00d11560b03ba2f99e7b8d11215cbf0e11a5d11c0c4c6dd537a",
+      "claimed": "13f74aeb2bd3a00d11560b03ba2f99e7b8d11215cbf0e11a5d11c0c4c6dd537a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\verification.json",
+      "bytes": 70750,
+      "sha256": "f4a80182b30ae9307b4a328bb81610c3900ef8c8e7c3ba4751d09674ea2dc881",
+      "claimed": "f4a80182b30ae9307b4a328bb81610c3900ef8c8e7c3ba4751d09674ea2dc881"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\element.n3",
+      "bytes": 14026,
+      "sha256": "ddb33a7561e9b0156e460c1d9718c107db7f3cd2eaca238a5bd6efdda4d148b6",
+      "claimed": "ddb33a7561e9b0156e460c1d9718c107db7f3cd2eaca238a5bd6efdda4d148b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\source-register.json",
+      "bytes": 3579,
+      "sha256": "6323e22c8872e7c063a919a159108ce3ec7f6c6d81e5a668807c322026dbebab",
+      "claimed": "6323e22c8872e7c063a919a159108ce3ec7f6c6d81e5a668807c322026dbebab"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\semantic-parity.json",
+      "bytes": 146104,
+      "sha256": "56e0d6ac6606097b8292bb535c48d772a484b53f26c7451f864af7c508ea2dfa",
+      "claimed": "56e0d6ac6606097b8292bb535c48d772a484b53f26c7451f864af7c508ea2dfa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\depth-and-clearance.json",
+      "bytes": 17909,
+      "sha256": "45a1b178be5ff3e8fbe31b312e4755ae2f3da02438c73a999cf7172820300c2c",
+      "claimed": "45a1b178be5ff3e8fbe31b312e4755ae2f3da02438c73a999cf7172820300c2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\validate.log",
+      "bytes": 7326,
+      "sha256": "dd8cbb60d3940748e77dc444f0f2877d971c854ae88165e771fe6394559950e3",
+      "claimed": "dd8cbb60d3940748e77dc444f0f2877d971c854ae88165e771fe6394559950e3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\canonical-reopen.log",
+      "bytes": 615,
+      "sha256": "190925e5776fa3ebc4ba9afafc78b4970ef535777bc819ec7a4e8739559f6c64",
+      "claimed": "190925e5776fa3ebc4ba9afafc78b4970ef535777bc819ec7a4e8739559f6c64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\repack.vibe",
+      "bytes": 4294,
+      "sha256": "5b4de9726596a06c6881c458ba96988ac15b58f6b09cd9cba772836ce18f43ff",
+      "claimed": "5b4de9726596a06c6881c458ba96988ac15b58f6b09cd9cba772836ce18f43ff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\native-model-validation.json",
+      "bytes": 3624,
+      "sha256": "e6e2e03e7757ba6cd685b6e25456f392699e9d3a27d7e5d51e4cf4019ce0a062",
+      "claimed": "e6e2e03e7757ba6cd685b6e25456f392699e9d3a27d7e5d51e4cf4019ce0a062"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\parameter-ledger.json",
+      "bytes": 2718,
+      "sha256": "42a123b2b4c61db9687ec803d55ca986141dad854946a512d034c53eb5557ba3",
+      "claimed": "42a123b2b4c61db9687ec803d55ca986141dad854946a512d034c53eb5557ba3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\source.vibe",
+      "bytes": 678806,
+      "sha256": "4f978c7c23b4d4ca002ea7c005aa96b86ccef245dd86551a41caf67fcb344afd",
+      "claimed": "4f978c7c23b4d4ca002ea7c005aa96b86ccef245dd86551a41caf67fcb344afd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\element.q42",
+      "bytes": 8684,
+      "sha256": "37a2baa38b55c622b8030cc25485bc9457567e76a14909f43071be67e1b604e1",
+      "claimed": "37a2baa38b55c622b8030cc25485bc9457567e76a14909f43071be67e1b604e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\registered-multiscale-organ-to-cellular-cutaway-and-radial-tissue-depth-picking-envelope-skl2.q42",
+      "bytes": 8684,
+      "sha256": "23eeaa62c355e6da68fc86373403a94859bde822c77e68c3f71fd7d285e12a1d",
+      "claimed": "23eeaa62c355e6da68fc86373403a94859bde822c77e68c3f71fd7d285e12a1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\element.shacl.ttl",
+      "bytes": 1098,
+      "sha256": "af9ab019a26b1586d1bd2cbc364276fe1ab87ae37e6f04a7039defcc79689411",
+      "claimed": "af9ab019a26b1586d1bd2cbc364276fe1ab87ae37e6f04a7039defcc79689411"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\element.shex",
+      "bytes": 361,
+      "sha256": "17a1efd57e568512ea9c417bbdb08e4a8f9a2bdcdc0cb09c6561a9af419d780d",
+      "claimed": "17a1efd57e568512ea9c417bbdb08e4a8f9a2bdcdc0cb09c6561a9af419d780d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\partonomy-rules.n3",
+      "bytes": 630,
+      "sha256": "fac6fd9ef5ac592bc5107424eaa5ac91a1f62d6c5243675070b404066c1f1fca",
+      "claimed": "fac6fd9ef5ac592bc5107424eaa5ac91a1f62d6c5243675070b404066c1f1fca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\rights\\authorship.n3",
+      "bytes": 637,
+      "sha256": "84cee0f841593c3bac5250d438edd2a9b4100c0209877d9ee5c78dc6be80f149",
+      "claimed": "84cee0f841593c3bac5250d438edd2a9b4100c0209877d9ee5c78dc6be80f149"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\manifest.q42.yaml",
+      "bytes": 3853,
+      "sha256": "cf8c32e181ff87554d0615c2f34c21f4edceecaf47ab0588d3ccbcdaeb876361",
+      "claimed": "cf8c32e181ff87554d0615c2f34c21f4edceecaf47ab0588d3ccbcdaeb876361"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\species.md",
+      "bytes": 3180,
+      "sha256": "1544d856369b8cba097c9763e9cfde89191bc637f709e55b306e8d71548e441a",
+      "claimed": "1544d856369b8cba097c9763e9cfde89191bc637f709e55b306e8d71548e441a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 294012,
+      "sha256": "cdbaa98b6244aa9af94310cc10330d7fd8667c8b55cf8eb3b0f6fd9431b16c66",
+      "claimed": "cdbaa98b6244aa9af94310cc10330d7fd8667c8b55cf8eb3b0f6fd9431b16c66"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\preview\\index.html",
+      "bytes": 1237778,
+      "sha256": "493f77ea8c1eab3c3ed8b910b4b99f9733079b087fafe8a0459ea5c15b833c86",
+      "claimed": "493f77ea8c1eab3c3ed8b910b4b99f9733079b087fafe8a0459ea5c15b833c86"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\preview\\review-receipt.json",
+      "bytes": 4002,
+      "sha256": "ad4fb451b14407af450c92710468687f046781d585317a17df99dc4e48a4a1d5",
+      "claimed": "ad4fb451b14407af450c92710468687f046781d585317a17df99dc4e48a4a1d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 271120,
+      "sha256": "d8dc543bb503dadb73e4b042482ef67e044725817f226f2b5773c8c1140ea6b1",
+      "claimed": "d8dc543bb503dadb73e4b042482ef67e044725817f226f2b5773c8c1140ea6b1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 345899,
+      "sha256": "1cd8df6494df41db974f1c00e29a6079333836966d1201d6c46a6fdd40c97fb2",
+      "claimed": "1cd8df6494df41db974f1c00e29a6079333836966d1201d6c46a6fdd40c97fb2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-full\\coronal-tissue-only.json",
+      "bytes": 1734,
+      "sha256": "5134ee1e76077122ed5922896a99ce570bd218836f7cd74dfb1f389a8c4fd585",
+      "claimed": "5134ee1e76077122ed5922896a99ce570bd218836f7cd74dfb1f389a8c4fd585"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-full\\produce.log",
+      "bytes": 345,
+      "sha256": "5adae502afe5cb4d9fc2def5f307046a25616607baa8b465e15ecde521a9996f",
+      "claimed": "5adae502afe5cb4d9fc2def5f307046a25616607baa8b465e15ecde521a9996f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-full\\source-leaf.hmc",
+      "bytes": 2055807,
+      "sha256": "e9bd04ff3e79e6ace5852deaf3a6f998241fdb317f8391e3e5424d9a7daa39ac",
+      "claimed": "e9bd04ff3e79e6ace5852deaf3a6f998241fdb317f8391e3e5424d9a7daa39ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-full\\source.vibe",
+      "bytes": 682597,
+      "sha256": "f3b553609629f10ec73ee763ae8dabc06e78f3f53ed31190a789c44bd7fc5d47",
+      "claimed": "f3b553609629f10ec73ee763ae8dabc06e78f3f53ed31190a789c44bd7fc5d47"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-full\\export\\registered-multiscale-organ-to-cellular-cutaway-and-radial-tissue-depth-picking-envelope-skl2.10d",
+      "bytes": 530816,
+      "sha256": "1612cc4efb46a8374e51a3dd817c1f9e386e71eea54e747e4d85fc49ef80b316",
+      "claimed": "1612cc4efb46a8374e51a3dd817c1f9e386e71eea54e747e4d85fc49ef80b316"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-full\\export\\registered-multiscale-organ-to-cellular-cutaway-and-radial-tissue-depth-picking-envelope-skl2.sdfb",
+      "bytes": 278848,
+      "sha256": "1d359a0413d041c7c019afae357eea0fe0a4c87033686276ca185b9218d89829",
+      "claimed": "1d359a0413d041c7c019afae357eea0fe0a4c87033686276ca185b9218d89829"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-full\\export\\controls\\coronal-bronchial-bifurcation-exact.json",
+      "bytes": 1303,
+      "sha256": "b58818c6a47b00925c0a9e50bc31c1ef2346ef9e935bc6a0f262219bae8c286d",
+      "claimed": "b58818c6a47b00925c0a9e50bc31c1ef2346ef9e935bc6a0f262219bae8c286d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-full\\export\\controls\\full-source.10d",
+      "bytes": 527552,
+      "sha256": "e94bc4c220803fc9357e54dc91cc8adf6abb568737cf2b6f8d03e26c83ed5415",
+      "claimed": "e94bc4c220803fc9357e54dc91cc8adf6abb568737cf2b6f8d03e26c83ed5415"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-full\\export\\controls\\oblique-multiscale-tissue-depth.json",
+      "bytes": 1305,
+      "sha256": "e29c64b0b680164323fc0280776fc1d20c0f4f3ab93e9a6df8c8c3837239db3c",
+      "claimed": "e29c64b0b680164323fc0280776fc1d20c0f4f3ab93e9a6df8c8c3837239db3c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-full\\export\\controls\\sagittal-venous-valve-enclosure.json",
+      "bytes": 1305,
+      "sha256": "6d2546e18016726105ba1c21b2aa29ca15ddd0ae78a89aab4c13dd1d485afadf",
+      "claimed": "6d2546e18016726105ba1c21b2aa29ca15ddd0ae78a89aab4c13dd1d485afadf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-vein\\produce.log",
+      "bytes": 345,
+      "sha256": "9f2a5ff000ffe5895e0c4910eaf25975659aaf882d21e5246d88abd502a6ec79",
+      "claimed": "9f2a5ff000ffe5895e0c4910eaf25975659aaf882d21e5246d88abd502a6ec79"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-vein\\source-leaf.hmc",
+      "bytes": 1247636,
+      "sha256": "69d2665466c1c5059c267a675f473b9a3ab8134b149088f43c6f7df7c5092071",
+      "claimed": "69d2665466c1c5059c267a675f473b9a3ab8134b149088f43c6f7df7c5092071"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-vein\\source.vibe",
+      "bytes": 679229,
+      "sha256": "4488e27d3ae5b2e2fba62c92744a33612610a9e7107a2888b3fee86d25517cc7",
+      "claimed": "4488e27d3ae5b2e2fba62c92744a33612610a9e7107a2888b3fee86d25517cc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-vein\\export\\enclosed-venous-valvular-conduit-lumen.10d",
+      "bytes": 296640,
+      "sha256": "eaf205af10749332f9ffe1e9cd3db50ae6a7c61538eb12be1af84945b540d465",
+      "claimed": "eaf205af10749332f9ffe1e9cd3db50ae6a7c61538eb12be1af84945b540d465"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-vein\\export\\enclosed-venous-valvular-conduit-lumen.sdfb",
+      "bytes": 247744,
+      "sha256": "e2acd41dccaab079623474ac5dcdddc50501b996c113462c2c2e77f093d6abe0",
+      "claimed": "e2acd41dccaab079623474ac5dcdddc50501b996c113462c2c2e77f093d6abe0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-vein\\export\\sections\\oblique-multiscale-tissue-depth.json",
+      "bytes": 1310,
+      "sha256": "64998356d8a2953f2b54c8ef30a929744c6b1daf5b604512aac575d0c986a206",
+      "claimed": "64998356d8a2953f2b54c8ef30a929744c6b1daf5b604512aac575d0c986a206"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-vein\\export\\sections\\sagittal-venous-valve-enclosure.json",
+      "bytes": 1308,
+      "sha256": "2ff8d4661f581ebe91e38b08bb841b8d66a2273defd42f6fbd6410c74e5e90e2",
+      "claimed": "2ff8d4661f581ebe91e38b08bb841b8d66a2273defd42f6fbd6410c74e5e90e2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-air\\produce.log",
+      "bytes": 381,
+      "sha256": "b2d6182d2b631112e86c647fa612cabe85d561f0535704dfee1359bd74aa6f87",
+      "claimed": "b2d6182d2b631112e86c647fa612cabe85d561f0535704dfee1359bd74aa6f87"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-air\\source-leaf.hmc",
+      "bytes": 2799620,
+      "sha256": "64063078c582a11e7628bed506e2bc45a8807796d43fedf142b29112b61de76c",
+      "claimed": "64063078c582a11e7628bed506e2bc45a8807796d43fedf142b29112b61de76c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-air\\source.vibe",
+      "bytes": 435639,
+      "sha256": "066929276ce674783a2fbc0db208327f014cb9ef0ec51fbf6476645c46651b1e",
+      "claimed": "066929276ce674783a2fbc0db208327f014cb9ef0ec51fbf6476645c46651b1e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-air\\export\\segmental-bronchial-mucosal-airway-lumen.10d",
+      "bytes": 1285824,
+      "sha256": "f61c90f0dc8c4e086c2c80e8e5797c041bbdd8973adea56206880d3b8d0a873d",
+      "claimed": "f61c90f0dc8c4e086c2c80e8e5797c041bbdd8973adea56206880d3b8d0a873d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-air\\export\\segmental-bronchial-mucosal-airway-lumen.sdfb",
+      "bytes": 1055296,
+      "sha256": "cf862d7e7047bbee68fb3d927d814dd90e06f715e0493350f774a270ebd5fbca",
+      "claimed": "cf862d7e7047bbee68fb3d927d814dd90e06f715e0493350f774a270ebd5fbca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\fields-air\\export\\sections\\coronal-bronchial-bifurcation.json",
+      "bytes": 1318,
+      "sha256": "34cc6639b4ab626018d4edc7b49dcc86c41989ba6aa358ce29fd8147bb50d588",
+      "claimed": "34cc6639b4ab626018d4edc7b49dcc86c41989ba6aa358ce29fd8147bb50d588"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\microscope\\produce.log",
+      "bytes": 341,
+      "sha256": "be3e3ca60fb56f77acbd67d98ecdc41eede3b1cfa1e84935582f74c70186460a",
+      "claimed": "be3e3ca60fb56f77acbd67d98ecdc41eede3b1cfa1e84935582f74c70186460a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\microscope\\source-leaf.hmc",
+      "bytes": 955696,
+      "sha256": "204447653217e028db056e6593d598c97d9ef7c7562d8a633d3ef1821f629505",
+      "claimed": "204447653217e028db056e6593d598c97d9ef7c7562d8a633d3ef1821f629505"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\microscope\\source.vibe",
+      "bytes": 644839,
+      "sha256": "ecc6c54bd15dd426d1acc6390074af7389efc16b92df171d6cea34d3b5e2eb55",
+      "claimed": "ecc6c54bd15dd426d1acc6390074af7389efc16b92df171d6cea34d3b5e2eb55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\microscope\\export\\microscopy\\bronchial-ciliated-epithelium.10d",
+      "bytes": 293248,
+      "sha256": "39c4584cb34289b1209b33d0cf59e0ff74f98efba3bed2d8076718c83f0d8ca3",
+      "claimed": "39c4584cb34289b1209b33d0cf59e0ff74f98efba3bed2d8076718c83f0d8ca3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\bronchial-preview.log",
+      "bytes": 141,
+      "sha256": "8aedd50ef56ccdb66426dc76d1b32e4397915eebd2f23b10645ced36f223a6fc",
+      "claimed": "8aedd50ef56ccdb66426dc76d1b32e4397915eebd2f23b10645ced36f223a6fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\cellular-preview.log",
+      "bytes": 140,
+      "sha256": "9a9ef03759b16950ff44b9d6934c253db4f1e0ff949d7882a44b26d35987e417",
+      "claimed": "9a9ef03759b16950ff44b9d6934c253db4f1e0ff949d7882a44b26d35987e417"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\valve-lumen-cast-preview.log",
+      "bytes": 148,
+      "sha256": "727182e3f44e2d82775be0e4ed4cf8123b2dc45b48ef09b6930fd4f609cf06a4",
+      "claimed": "727182e3f44e2d82775be0e4ed4cf8123b2dc45b48ef09b6930fd4f609cf06a4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\venous-preview.log",
+      "bytes": 138,
+      "sha256": "24d3c9235c59610f25f1a1076d7a9c31da8a9b2db3f78ce06782f9bb2ba9b4e4",
+      "claimed": "24d3c9235c59610f25f1a1076d7a9c31da8a9b2db3f78ce06782f9bb2ba9b4e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\bronchial\\front-view-assumed.png",
+      "bytes": 417021,
+      "sha256": "fad4da52f0fcf0d77f892e943eaed584a9efc074cc0000097085e79a0614f18c",
+      "claimed": "fad4da52f0fcf0d77f892e943eaed584a9efc074cc0000097085e79a0614f18c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\bronchial\\index.html",
+      "bytes": 1787681,
+      "sha256": "3e1f28e22301f7d14ce099d59345bc8e7f51fbea4729f03eb6875d69edce537e",
+      "claimed": "3e1f28e22301f7d14ce099d59345bc8e7f51fbea4729f03eb6875d69edce537e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\bronchial\\review-receipt.json",
+      "bytes": 3779,
+      "sha256": "1c9369df02558195ba2b3e6ba5b59e9a8816726ea09465a797f1c9c1bfc08769",
+      "claimed": "1c9369df02558195ba2b3e6ba5b59e9a8816726ea09465a797f1c9c1bfc08769"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\bronchial\\side-view-assumed.png",
+      "bytes": 408621,
+      "sha256": "9f2fe8443be9dedb5eeede47af52d0ead51d740d0b496ad7ccb50abdbef23b57",
+      "claimed": "9f2fe8443be9dedb5eeede47af52d0ead51d740d0b496ad7ccb50abdbef23b57"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\bronchial\\three-quarter-view-assumed.png",
+      "bytes": 498135,
+      "sha256": "41eca18b2600103b96b170d42b22deab1811e26ce1014c3e6a8088b6faee2efa",
+      "claimed": "41eca18b2600103b96b170d42b22deab1811e26ce1014c3e6a8088b6faee2efa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\cellular\\front-view-assumed.png",
+      "bytes": 907483,
+      "sha256": "e95f80059b1fef0285b26b23c3ef4cec2b96757aef86528bc538f62ba567ae78",
+      "claimed": "e95f80059b1fef0285b26b23c3ef4cec2b96757aef86528bc538f62ba567ae78"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\cellular\\index.html",
+      "bytes": 3254459,
+      "sha256": "c6e29e7dab7150e8e6fc0f34589eccf4041091d24d7b8b3d313d9175a4948c6c",
+      "claimed": "c6e29e7dab7150e8e6fc0f34589eccf4041091d24d7b8b3d313d9175a4948c6c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\cellular\\review-receipt.json",
+      "bytes": 3712,
+      "sha256": "f43e5ea0fa157957b5e2af99d04e075dbd0da7b96fd6497d8fd6470e50dfe16a",
+      "claimed": "f43e5ea0fa157957b5e2af99d04e075dbd0da7b96fd6497d8fd6470e50dfe16a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\cellular\\side-view-assumed.png",
+      "bytes": 346327,
+      "sha256": "4ea7ebed387cd454c7691fac53a4dec7320f3d3654c449cdd9770008114e193b",
+      "claimed": "4ea7ebed387cd454c7691fac53a4dec7320f3d3654c449cdd9770008114e193b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\cellular\\three-quarter-view-assumed.png",
+      "bytes": 1170071,
+      "sha256": "1240c25cdf3cd70f1c517f8e6534afbac6823c57d283e2a8585df9cfea1cc3fa",
+      "claimed": "1240c25cdf3cd70f1c517f8e6534afbac6823c57d283e2a8585df9cfea1cc3fa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\valve-lumen-cast\\front-view-assumed.png",
+      "bytes": 199983,
+      "sha256": "d8ef7d276925424aaf334085797abf6b0145eab15d470d0f677e48e63f22d25a",
+      "claimed": "d8ef7d276925424aaf334085797abf6b0145eab15d470d0f677e48e63f22d25a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\valve-lumen-cast\\index.html",
+      "bytes": 835112,
+      "sha256": "4f44c6dc749ea1c397c46a0c2928635d66abd0f4058a4857f3e829cb45cceb94",
+      "claimed": "4f44c6dc749ea1c397c46a0c2928635d66abd0f4058a4857f3e829cb45cceb94"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\valve-lumen-cast\\review-receipt.json",
+      "bytes": 3770,
+      "sha256": "ba2d8845369981048be4db57d9bc46889801db8266752b85c76d5bf8da679500",
+      "claimed": "ba2d8845369981048be4db57d9bc46889801db8266752b85c76d5bf8da679500"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\valve-lumen-cast\\side-view-assumed.png",
+      "bytes": 198737,
+      "sha256": "402e7a1144c3a7d6da095dd0733de7680c4e19151ec12821bdf77a74e38d1eff",
+      "claimed": "402e7a1144c3a7d6da095dd0733de7680c4e19151ec12821bdf77a74e38d1eff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\valve-lumen-cast\\three-quarter-view-assumed.png",
+      "bytes": 210659,
+      "sha256": "634795f0044d093d0a8217498c28508a2032e1e580a8abce6e8daeb823d452d3",
+      "claimed": "634795f0044d093d0a8217498c28508a2032e1e580a8abce6e8daeb823d452d3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\venous\\front-view-assumed.png",
+      "bytes": 195318,
+      "sha256": "27b442d73a7bb6f9bb9169550fe8eab146db705197b069b79ff718028ad71ee5",
+      "claimed": "27b442d73a7bb6f9bb9169550fe8eab146db705197b069b79ff718028ad71ee5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\venous\\index.html",
+      "bytes": 830686,
+      "sha256": "09e87373d164ca35b30c407f77785cbaf32066abc87a0c3f2ea6784a98073e9a",
+      "claimed": "09e87373d164ca35b30c407f77785cbaf32066abc87a0c3f2ea6784a98073e9a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\venous\\review-receipt.json",
+      "bytes": 3763,
+      "sha256": "8c06c17cd72cea88c1059ef7ae41823e0d510f5104bd5147687cbe322a2e0cc0",
+      "claimed": "8c06c17cd72cea88c1059ef7ae41823e0d510f5104bd5147687cbe322a2e0cc0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\venous\\side-view-assumed.png",
+      "bytes": 203001,
+      "sha256": "0f88384a2ef843dab57582a2967cd74b97e4fdcc6baec334b4e2af0679cb966e",
+      "claimed": "0f88384a2ef843dab57582a2967cd74b97e4fdcc6baec334b4e2af0679cb966e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\regional-previews\\venous\\three-quarter-view-assumed.png",
+      "bytes": 207728,
+      "sha256": "b592b99c4d948b7d3b9504e7e3593b456bab18b56be57dc3432538307a0fe51b",
+      "claimed": "b592b99c4d948b7d3b9504e7e3593b456bab18b56be57dc3432538307a0fe51b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\enclosed-venous-valvular-conduit-lumen.10d",
+      "bytes": 296640,
+      "sha256": "eaf205af10749332f9ffe1e9cd3db50ae6a7c61538eb12be1af84945b540d465",
+      "claimed": "eaf205af10749332f9ffe1e9cd3db50ae6a7c61538eb12be1af84945b540d465"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\enclosed-venous-valvular-conduit-lumen.sdfb",
+      "bytes": 247744,
+      "sha256": "e2acd41dccaab079623474ac5dcdddc50501b996c113462c2c2e77f093d6abe0",
+      "claimed": "e2acd41dccaab079623474ac5dcdddc50501b996c113462c2c2e77f093d6abe0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\manifest.q42.yaml",
+      "bytes": 3853,
+      "sha256": "cf8c32e181ff87554d0615c2f34c21f4edceecaf47ab0588d3ccbcdaeb876361",
+      "claimed": "cf8c32e181ff87554d0615c2f34c21f4edceecaf47ab0588d3ccbcdaeb876361"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\segmental-bronchial-mucosal-airway-lumen.10d",
+      "bytes": 1285824,
+      "sha256": "f61c90f0dc8c4e086c2c80e8e5797c041bbdd8973adea56206880d3b8d0a873d",
+      "claimed": "f61c90f0dc8c4e086c2c80e8e5797c041bbdd8973adea56206880d3b8d0a873d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\segmental-bronchial-mucosal-airway-lumen.sdfb",
+      "bytes": 1055296,
+      "sha256": "cf862d7e7047bbee68fb3d927d814dd90e06f715e0493350f774a270ebd5fbca",
+      "claimed": "cf862d7e7047bbee68fb3d927d814dd90e06f715e0493350f774a270ebd5fbca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\species.md",
+      "bytes": 3180,
+      "sha256": "1544d856369b8cba097c9763e9cfde89191bc637f709e55b306e8d71548e441a",
+      "claimed": "1544d856369b8cba097c9763e9cfde89191bc637f709e55b306e8d71548e441a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\authoring\\depth.py",
+      "bytes": 9236,
+      "sha256": "caf152d829f508542d465dcaceefa501e4fc44d8fb5b69b61da77469ee234504",
+      "claimed": "caf152d829f508542d465dcaceefa501e4fc44d8fb5b69b61da77469ee234504"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\authoring\\field_wall_gate.py",
+      "bytes": 3709,
+      "sha256": "4f88920e0712096070d4f7c859bf648457f4bd14c93f772f70174ee8dab7378d",
+      "claimed": "4f88920e0712096070d4f7c859bf648457f4bd14c93f772f70174ee8dab7378d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\authoring\\microscope.vibe",
+      "bytes": 644839,
+      "sha256": "ecc6c54bd15dd426d1acc6390074af7389efc16b92df171d6cea34d3b5e2eb55",
+      "claimed": "ecc6c54bd15dd426d1acc6390074af7389efc16b92df171d6cea34d3b5e2eb55"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\authoring\\physical_proof.py",
+      "bytes": 7279,
+      "sha256": "dcc08b85711411cd910d379537b7d40f67963824d5dad80e9ff8fbd2df0cb294",
+      "claimed": "dcc08b85711411cd910d379537b7d40f67963824d5dad80e9ff8fbd2df0cb294"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\authoring\\runtime_witness.py",
+      "bytes": 5407,
+      "sha256": "d249b715fc15a0931d4bdaf78624701612a444dfdaea8e42a86ceff81e3191ac",
+      "claimed": "d249b715fc15a0931d4bdaf78624701612a444dfdaea8e42a86ceff81e3191ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\authoring\\section-source-0.vibe",
+      "bytes": 682597,
+      "sha256": "f3b553609629f10ec73ee763ae8dabc06e78f3f53ed31190a789c44bd7fc5d47",
+      "claimed": "f3b553609629f10ec73ee763ae8dabc06e78f3f53ed31190a789c44bd7fc5d47"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\authoring\\section-source-1.vibe",
+      "bytes": 679229,
+      "sha256": "4488e27d3ae5b2e2fba62c92744a33612610a9e7107a2888b3fee86d25517cc7",
+      "claimed": "4488e27d3ae5b2e2fba62c92744a33612610a9e7107a2888b3fee86d25517cc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\authoring\\section-source-2.vibe",
+      "bytes": 435639,
+      "sha256": "066929276ce674783a2fbc0db208327f014cb9ef0ec51fbf6476645c46651b1e",
+      "claimed": "066929276ce674783a2fbc0db208327f014cb9ef0ec51fbf6476645c46651b1e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\authoring\\source.vibe",
+      "bytes": 678806,
+      "sha256": "4f978c7c23b4d4ca002ea7c005aa96b86ccef245dd86551a41caf67fcb344afd",
+      "claimed": "4f978c7c23b4d4ca002ea7c005aa96b86ccef245dd86551a41caf67fcb344afd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\authoring\\tissue_mask.py",
+      "bytes": 2089,
+      "sha256": "7867c1580378328b3e0bf3cf2a17b9dfd88122b6ac1d34be8679b974f4b4794d",
+      "claimed": "7867c1580378328b3e0bf3cf2a17b9dfd88122b6ac1d34be8679b974f4b4794d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\controls\\coronal-bronchial-bifurcation.json",
+      "bytes": 1734,
+      "sha256": "5134ee1e76077122ed5922896a99ce570bd218836f7cd74dfb1f389a8c4fd585",
+      "claimed": "5134ee1e76077122ed5922896a99ce570bd218836f7cd74dfb1f389a8c4fd585"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\controls\\full-source.10d",
+      "bytes": 527552,
+      "sha256": "e94bc4c220803fc9357e54dc91cc8adf6abb568737cf2b6f8d03e26c83ed5415",
+      "claimed": "e94bc4c220803fc9357e54dc91cc8adf6abb568737cf2b6f8d03e26c83ed5415"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\controls\\oblique-multiscale-tissue-depth.json",
+      "bytes": 1305,
+      "sha256": "e29c64b0b680164323fc0280776fc1d20c0f4f3ab93e9a6df8c8c3837239db3c",
+      "claimed": "e29c64b0b680164323fc0280776fc1d20c0f4f3ab93e9a6df8c8c3837239db3c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\controls\\sagittal-venous-valve-enclosure.json",
+      "bytes": 1305,
+      "sha256": "6d2546e18016726105ba1c21b2aa29ca15ddd0ae78a89aab4c13dd1d485afadf",
+      "claimed": "6d2546e18016726105ba1c21b2aa29ca15ddd0ae78a89aab4c13dd1d485afadf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\microscopy\\bronchial-ciliated-epithelium.10d",
+      "bytes": 293248,
+      "sha256": "39c4584cb34289b1209b33d0cf59e0ff74f98efba3bed2d8076718c83f0d8ca3",
+      "claimed": "39c4584cb34289b1209b33d0cf59e0ff74f98efba3bed2d8076718c83f0d8ca3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\references\\admitted-wave61-airway.10d",
+      "bytes": 827392,
+      "sha256": "6c2bc8f3a25ba34423955e099ff3cfd2fd8c698e9dcaa8e985270bdbd8483c0e",
+      "claimed": "6c2bc8f3a25ba34423955e099ff3cfd2fd8c698e9dcaa8e985270bdbd8483c0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\references\\direct-organ-registration.10d",
+      "bytes": 1157440,
+      "sha256": "7c41cee53bb828be1d758a5bf0b3b7d2ea1c33df9a6a4b6cbcfc08edb21143c6",
+      "claimed": "7c41cee53bb828be1d758a5bf0b3b7d2ea1c33df9a6a4b6cbcfc08edb21143c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\rights\\authorship.n3",
+      "bytes": 637,
+      "sha256": "84cee0f841593c3bac5250d438edd2a9b4100c0209877d9ee5c78dc6be80f149",
+      "claimed": "84cee0f841593c3bac5250d438edd2a9b4100c0209877d9ee5c78dc6be80f149"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\runtime\\depth-and-clearance.json",
+      "bytes": 17909,
+      "sha256": "45a1b178be5ff3e8fbe31b312e4755ae2f3da02438c73a999cf7172820300c2c",
+      "claimed": "45a1b178be5ff3e8fbe31b312e4755ae2f3da02438c73a999cf7172820300c2c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\sections\\coronal-z-plus-8p8mm-offset-bronchial-bifurcation.json",
+      "bytes": 1318,
+      "sha256": "34cc6639b4ab626018d4edc7b49dcc86c41989ba6aa358ce29fd8147bb50d588",
+      "claimed": "34cc6639b4ab626018d4edc7b49dcc86c41989ba6aa358ce29fd8147bb50d588"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\sections\\oblique-multiscale-tissue-depth.json",
+      "bytes": 1310,
+      "sha256": "64998356d8a2953f2b54c8ef30a929744c6b1daf5b604512aac575d0c986a206",
+      "claimed": "64998356d8a2953f2b54c8ef30a929744c6b1daf5b604512aac575d0c986a206"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\sections\\sagittal-venous-valve-enclosure.json",
+      "bytes": 1308,
+      "sha256": "2ff8d4661f581ebe91e38b08bb841b8d66a2273defd42f6fbd6410c74e5e90e2",
+      "claimed": "2ff8d4661f581ebe91e38b08bb841b8d66a2273defd42f6fbd6410c74e5e90e2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\semantics\\element.n3",
+      "bytes": 14026,
+      "sha256": "ddb33a7561e9b0156e460c1d9718c107db7f3cd2eaca238a5bd6efdda4d148b6",
+      "claimed": "ddb33a7561e9b0156e460c1d9718c107db7f3cd2eaca238a5bd6efdda4d148b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\semantics\\element.q42",
+      "bytes": 8684,
+      "sha256": "37a2baa38b55c622b8030cc25485bc9457567e76a14909f43071be67e1b604e1",
+      "claimed": "37a2baa38b55c622b8030cc25485bc9457567e76a14909f43071be67e1b604e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\semantics\\element.shacl.ttl",
+      "bytes": 1098,
+      "sha256": "af9ab019a26b1586d1bd2cbc364276fe1ab87ae37e6f04a7039defcc79689411",
+      "claimed": "af9ab019a26b1586d1bd2cbc364276fe1ab87ae37e6f04a7039defcc79689411"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\semantics\\element.shex",
+      "bytes": 361,
+      "sha256": "17a1efd57e568512ea9c417bbdb08e4a8f9a2bdcdc0cb09c6561a9af419d780d",
+      "claimed": "17a1efd57e568512ea9c417bbdb08e4a8f9a2bdcdc0cb09c6561a9af419d780d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\semantics\\partonomy-rules.n3",
+      "bytes": 630,
+      "sha256": "fac6fd9ef5ac592bc5107424eaa5ac91a1f62d6c5243675070b404066c1f1fca",
+      "claimed": "fac6fd9ef5ac592bc5107424eaa5ac91a1f62d6c5243675070b404066c1f1fca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\semantics\\registered-multiscale-organ-to-cellular-cutaway-and-radial-tissue-depth-picking-envelope-skl2.q42",
+      "bytes": 8684,
+      "sha256": "23eeaa62c355e6da68fc86373403a94859bde822c77e68c3f71fd7d285e12a1d",
+      "claimed": "23eeaa62c355e6da68fc86373403a94859bde822c77e68c3f71fd7d285e12a1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\views\\valve-lumen-reverse-form.10d",
+      "bytes": 28416,
+      "sha256": "6214fcfe4a639068ae82a87981c5d68ab1c422bcecd3591f32e798ac6a1d1ebc",
+      "claimed": "6214fcfe4a639068ae82a87981c5d68ab1c422bcecd3591f32e798ac6a1d1ebc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\export\\authoring\\diagnostics\\coronal-bronchial-bifurcation-native-unfiltered.json",
+      "bytes": 1303,
+      "sha256": "b58818c6a47b00925c0a9e50bc31c1ef2346ef9e935bc6a0f262219bae8c286d",
+      "claimed": "b58818c6a47b00925c0a9e50bc31c1ef2346ef9e935bc6a0f262219bae8c286d"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-exact-native-crop\\source-leaf.hmc",
+      "bytes": 787701,
+      "sha256": "88944d2921f822aeb202af7e39cf421306c8a190d9bfb88f9fc8f19a162fcb95"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-exact-native-csg-base\\source-leaf.hmc",
+      "bytes": 1230879,
+      "sha256": "82acadd7c53d7e33471c148c15134c311ed28e27188b434cd50069fb6ca685bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-reduced-geometry\\source-leaf.hmc",
+      "bytes": 1206958,
+      "sha256": "493e4ae37834c40f6d1d9e399cd240284d106e0f8ead888bdf20a7bf4e109e51"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\assembly-direct\\source-leaf.hmc",
+      "bytes": 2226861,
+      "sha256": "05512d53aadea6da5d1914029ba8c2e459c94d308f11fddfbe69e15a838b53d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\vein-cast-view\\source-leaf.hmc",
+      "bytes": 87305,
+      "sha256": "bfe95988932b7389000d6e8d92b9482d9d3edc855926b826b4ab0b72f68fa3f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\vein-region-a\\fields-vein\\source-leaf.hmc",
+      "bytes": 657808,
+      "sha256": "58d351c0368a3ca03545720a96b2edf1924aa2216e17a3f23f0e690d6fc7029e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\native-b\\fields-air\\source-leaf.hmc",
+      "bytes": 1345545,
+      "sha256": "c206eb90058c46b8f0af2ba7bb73452efd4da76ead9e33dca5103dcc578454ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\native-b\\fields-full\\source-leaf.hmc",
+      "bytes": 2055807,
+      "sha256": "e9bd04ff3e79e6ace5852deaf3a6f998241fdb317f8391e3e5424d9a7daa39ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\native-b\\fields-vein\\source-leaf.hmc",
+      "bytes": 1247636,
+      "sha256": "69d2665466c1c5059c267a675f473b9a3ab8134b149088f43c6f7df7c5092071"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\native-a\\geometry\\source-leaf.hmc",
+      "bytes": 1317552,
+      "sha256": "eecdb83355d2742a5300513e37fa91ef04941e954aeae6d637103ea3cfdaea5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\micro-b\\microscope\\source-leaf.hmc",
+      "bytes": 955696,
+      "sha256": "204447653217e028db056e6593d598c97d9ef7c7562d8a633d3ef1821f629505"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-refine-a\\fields-air\\source-leaf.hmc",
+      "bytes": 1849353,
+      "sha256": "9901c5c08565b119cd8168caf0afb2f3859e91b3c4a971a8134a05800983c2bd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-closed-crop-base\\fields-air\\source-leaf.hmc",
+      "bytes": 1132545,
+      "sha256": "9f6e33fcdeda2f235ace769950b3f15ff28832afa51f70a2ffbb5da424c3b825"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-closed-crop\\fields-air\\source-leaf.hmc",
+      "bytes": 1980428,
+      "sha256": "b1e193fddd13e53fa0e8c0ed8aa503beb7a729888077c0e0476010b0e8819685"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-window-refine\\fields-air\\source-leaf.hmc",
+      "bytes": 2799620,
+      "sha256": "64063078c582a11e7628bed506e2bc45a8807796d43fedf142b29112b61de76c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-window-padding33\\fields-air\\source-leaf.hmc",
+      "bytes": 1079301,
+      "sha256": "a72fba74a96503bd0c89052ddf40f8b321d3f780bbdf7021d9d703beb69febaa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-window\\fields-air\\source-leaf.hmc",
+      "bytes": 1067020,
+      "sha256": "29bd26a5954030a2deec74c12eb4f93044ef8f379ddcef73810ee1351c4e2d4d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-paired-refine\\fields-air\\source-leaf.hmc",
+      "bytes": 2103298,
+      "sha256": "f0942b3d3411171421f7e9b9255a0f55c4b5a4698a8ef7bb719f5fb09c3bc98f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-paired-padding3\\fields-air\\source-leaf.hmc",
+      "bytes": 1030159,
+      "sha256": "b1d9ad0388bae98a1cc94f9ffbc8504db0164c39e3006427e0fd826ff3353302"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-paired\\fields-air\\source-leaf.hmc",
+      "bytes": 1005576,
+      "sha256": "4b2a1afb7abd96e954a5806d0c0a32e7f802955eaaf4d7ded52c528756c196b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\vein-region-a\\fields-vein\\export\\enclosed-venous-valvular-conduit-lumen.10d",
+      "bytes": 296640,
+      "sha256": "eaf205af10749332f9ffe1e9cd3db50ae6a7c61538eb12be1af84945b540d465"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\vein-cast-view\\export\\valve-lumen-reverse-form.10d",
+      "bytes": 28416,
+      "sha256": "6214fcfe4a639068ae82a87981c5d68ab1c422bcecd3591f32e798ac6a1d1ebc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\native-b\\fields-vein\\export\\enclosed-venous-valvular-conduit-lumen.10d",
+      "bytes": 296640,
+      "sha256": "eaf205af10749332f9ffe1e9cd3db50ae6a7c61538eb12be1af84945b540d465"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\native-b\\fields-full\\export\\registered-multiscale-organ-to-cellular-cutaway-and-radial-tissue-depth-picking-envelope-skl2.10d",
+      "bytes": 530816,
+      "sha256": "1612cc4efb46a8374e51a3dd817c1f9e386e71eea54e747e4d85fc49ef80b316"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\native-b\\fields-full\\export\\controls\\full-source.10d",
+      "bytes": 527552,
+      "sha256": "e94bc4c220803fc9357e54dc91cc8adf6abb568737cf2b6f8d03e26c83ed5415"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\native-b\\fields-air\\export\\segmental-bronchial-mucosal-airway-lumen.10d",
+      "bytes": 479744,
+      "sha256": "4cc39f9215dcbab9b39de2bfbd37765e63703825c8d493e57ba88a3ce8c9e479"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\native-a\\geometry\\export\\airway.10d",
+      "bytes": 316160,
+      "sha256": "7605cfe3d8040d39ad0e8cf55b203530302d6c92036199dc3dbdf8ea8ddc3412"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\native-a\\geometry\\export\\anatomy.10d",
+      "bytes": 247680,
+      "sha256": "47e6a4cb3b7ca7c45b4ce7eeb741411ff9dfdeeb20b3b319852174f2fdf9f133"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\native-a\\geometry\\export\\vein.10d",
+      "bytes": 47808,
+      "sha256": "3faa8c5269a3a316a7e0f03d94c894ff20884069e8246eb5b51b5af63df34f15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\micro-b\\microscope\\export\\microscopy\\bronchial-ciliated-epithelium.10d",
+      "bytes": 293248,
+      "sha256": "39c4584cb34289b1209b33d0cf59e0ff74f98efba3bed2d8076718c83f0d8ca3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\strict\\export\\enclosed-venous-valvular-conduit-lumen.10d",
+      "bytes": 296640,
+      "sha256": "eaf205af10749332f9ffe1e9cd3db50ae6a7c61538eb12be1af84945b540d465"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\strict\\export\\registered-multiscale-organ-to-cellular-cutaway-and-radial-tissue-depth-picking-envelope-skl2.10d",
+      "bytes": 530816,
+      "sha256": "1612cc4efb46a8374e51a3dd817c1f9e386e71eea54e747e4d85fc49ef80b316"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\strict\\export\\segmental-bronchial-mucosal-airway-lumen.10d",
+      "bytes": 1285824,
+      "sha256": "f61c90f0dc8c4e086c2c80e8e5797c041bbdd8973adea56206880d3b8d0a873d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\strict\\export\\controls\\full-source.10d",
+      "bytes": 527552,
+      "sha256": "e94bc4c220803fc9357e54dc91cc8adf6abb568737cf2b6f8d03e26c83ed5415"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\strict\\export\\microscopy\\bronchial-ciliated-epithelium.10d",
+      "bytes": 293248,
+      "sha256": "39c4584cb34289b1209b33d0cf59e0ff74f98efba3bed2d8076718c83f0d8ca3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\strict\\export\\references\\admitted-wave61-airway.10d",
+      "bytes": 827392,
+      "sha256": "6c2bc8f3a25ba34423955e099ff3cfd2fd8c698e9dcaa8e985270bdbd8483c0e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\strict\\export\\references\\direct-organ-registration.10d",
+      "bytes": 1157440,
+      "sha256": "7c41cee53bb828be1d758a5bf0b3b7d2ea1c33df9a6a4b6cbcfc08edb21143c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\strict\\export\\views\\valve-lumen-reverse-form.10d",
+      "bytes": 28416,
+      "sha256": "6214fcfe4a639068ae82a87981c5d68ab1c422bcecd3591f32e798ac6a1d1ebc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\assembly-direct\\export\\airway.10d",
+      "bytes": 316160,
+      "sha256": "7605cfe3d8040d39ad0e8cf55b203530302d6c92036199dc3dbdf8ea8ddc3412"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\assembly-direct\\export\\anatomy.10d",
+      "bytes": 1157440,
+      "sha256": "7c41cee53bb828be1d758a5bf0b3b7d2ea1c33df9a6a4b6cbcfc08edb21143c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\assembly-direct\\export\\vein.10d",
+      "bytes": 47808,
+      "sha256": "3faa8c5269a3a316a7e0f03d94c894ff20884069e8246eb5b51b5af63df34f15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-refine-a\\fields-air\\export\\segmental-bronchial-mucosal-airway-lumen.10d",
+      "bytes": 772352,
+      "sha256": "a240350ee14df2328d2052224999b5e1d20895234364b76c5a31524a84325ec0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-reduced-geometry\\export\\airway.10d",
+      "bytes": 205376,
+      "sha256": "2f0ed91a4142f1541dcde3152d61db9778e8e07e15bf259c1be67eba8860081d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-reduced-geometry\\export\\anatomy.10d",
+      "bytes": 247680,
+      "sha256": "47e6a4cb3b7ca7c45b4ce7eeb741411ff9dfdeeb20b3b319852174f2fdf9f133"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-reduced-geometry\\export\\vein.10d",
+      "bytes": 47808,
+      "sha256": "3faa8c5269a3a316a7e0f03d94c894ff20884069e8246eb5b51b5af63df34f15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-exact-native-csg-base\\export\\segmental-bronchial-mucosal-airway-lumen.10d",
+      "bytes": 425408,
+      "sha256": "3bbd2850984aaa7d3d547b33ac94891fd4bbc7608a931edb0b0e7334feacd299"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-exact-native-crop\\export\\airway.10d",
+      "bytes": 174272,
+      "sha256": "d43206af44e59e5265bd3a6e649e7885e24c8186d640a2561b164dcce899cf10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-closed-crop-base\\fields-air\\export\\segmental-bronchial-mucosal-airway-lumen.10d",
+      "bytes": 435008,
+      "sha256": "6a04492a7e50fae959fb4927b855f0a30a91033f6c39120b0195cab8ea8de7cd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-closed-crop\\fields-air\\export\\segmental-bronchial-mucosal-airway-lumen.10d",
+      "bytes": 860096,
+      "sha256": "2ae6d9e4a308246fd1cb83d3b938c38e499af034f454ec7e9b2f2132789df64d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-window-refine\\fields-air\\export\\segmental-bronchial-mucosal-airway-lumen.10d",
+      "bytes": 1285824,
+      "sha256": "f61c90f0dc8c4e086c2c80e8e5797c041bbdd8973adea56206880d3b8d0a873d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-window-padding33\\fields-air\\export\\segmental-bronchial-mucosal-airway-lumen.10d",
+      "bytes": 425280,
+      "sha256": "0834551c03b9858ec391d9c264273a17a9669156a8668cf8c5d1af4508d791c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-window\\fields-air\\export\\segmental-bronchial-mucosal-airway-lumen.10d",
+      "bytes": 418368,
+      "sha256": "69e72e7b86479bce49679ed01cf36a1e9f12af798cc147c5e9c64cfdedc35142"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-paired-refine\\fields-air\\export\\segmental-bronchial-mucosal-airway-lumen.10d",
+      "bytes": 908288,
+      "sha256": "b531400b3bc44627f51a2e8c01b46116a5000af1d56b81663b82e6489517e39d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-paired-padding3\\fields-air\\export\\segmental-bronchial-mucosal-airway-lumen.10d",
+      "bytes": 369152,
+      "sha256": "2ad4decccf48f457cec326246f709e10406db28e4224f15abb1cced1d1f528a8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-paired\\fields-air\\export\\segmental-bronchial-mucosal-airway-lumen.10d",
+      "bytes": 359936,
+      "sha256": "23de2f918142bc63a7369ad52987d7f969c4a56de20225cc9342c7e6af308718"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\graph-before-literal-offset\\element.q42",
+      "bytes": 8475,
+      "sha256": "5a9f37dd6a0bdd44ffd7673aeba43f4fd89aef4a0b829db2067b63215a322544"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\graph-before-literal-offset\\registered-multiscale-organ-to-cellular-cutaway-and-radial-tissue-depth-picking-envelope-skl2.q42",
+      "bytes": 8475,
+      "sha256": "ad686287231359c54237728ecea2729fbbda3fa8aed2d4a7d130c6afa2119e3a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\graph-test\\element.q42",
+      "bytes": 8475,
+      "sha256": "782c5ec40c86e49dc3f213b1d0077955eed8801fd3f41c29c1c3dbec759ae22a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\graph-test\\registered-multiscale-organ-to-cellular-cutaway-and-radial-tissue-depth-picking-envelope-skl2.q42",
+      "bytes": 8475,
+      "sha256": "9857434d479c89134a49d8ef7b00d2d1dc6a380e47e3580041b24dcac17c1a7f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\strict\\export\\semantics\\element.q42",
+      "bytes": 8684,
+      "sha256": "37a2baa38b55c622b8030cc25485bc9457567e76a14909f43071be67e1b604e1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\strict\\export\\semantics\\registered-multiscale-organ-to-cellular-cutaway-and-radial-tissue-depth-picking-envelope-skl2.q42",
+      "bytes": 8684,
+      "sha256": "23eeaa62c355e6da68fc86373403a94859bde822c77e68c3f71fd7d285e12a1d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\native-b\\fields-full\\export\\controls\\coronal-bronchial-bifurcation-exact.json",
+      "bytes": 1303,
+      "sha256": "b58818c6a47b00925c0a9e50bc31c1ef2346ef9e935bc6a0f262219bae8c286d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\native-b\\fields-air\\export\\sections\\coronal-bronchial-bifurcation.json",
+      "bytes": 989,
+      "sha256": "cf73082b6ab8416e823ff05b9ee81969d7178f8f5585d58815662d4160581720"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\strict\\export\\controls\\coronal-bronchial-bifurcation.json",
+      "bytes": 1734,
+      "sha256": "5134ee1e76077122ed5922896a99ce570bd218836f7cd74dfb1f389a8c4fd585"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\strict\\export\\sections\\coronal-z-plus-8p8mm-offset-bronchial-bifurcation.json",
+      "bytes": 1318,
+      "sha256": "34cc6639b4ab626018d4edc7b49dcc86c41989ba6aa358ce29fd8147bb50d588"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\canonical\\strict\\export\\authoring\\diagnostics\\coronal-bronchial-bifurcation-native-unfiltered.json",
+      "bytes": 1303,
+      "sha256": "b58818c6a47b00925c0a9e50bc31c1ef2346ef9e935bc6a0f262219bae8c286d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-refine-a\\fields-air\\export\\sections\\coronal-bronchial-bifurcation.json",
+      "bytes": 993,
+      "sha256": "0ac75b7074ca8dbd7124d0d7d11f6c0fbf7eb49e5957610e9f3d4942c0c597d9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-exact-native-csg-base\\export\\sections\\coronal-z-plus-8p8mm-offset-bronchial-bifurcation.json",
+      "bytes": 1315,
+      "sha256": "bc2a9fa8e301bfa752a1d79e3b567875bd3b67d62c63187d4cdde3724bcc2227"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-closed-crop-base\\fields-air\\export\\sections\\coronal-bronchial-bifurcation.json",
+      "bytes": 1307,
+      "sha256": "eb1660da15a8c7eaafa12084b411d6c8b3fae8ae719c0d7cc7da39a3f14ae24e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-closed-crop\\fields-air\\export\\sections\\coronal-bronchial-bifurcation.json",
+      "bytes": 1317,
+      "sha256": "56d5ab502a8ed0fb20959b3a9e35348a28e3f30ab85661d9f3da60b796e9da27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-window-refine\\fields-air\\export\\sections\\coronal-bronchial-bifurcation.json",
+      "bytes": 1318,
+      "sha256": "34cc6639b4ab626018d4edc7b49dcc86c41989ba6aa358ce29fd8147bb50d588"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-window-padding33\\fields-air\\export\\sections\\coronal-bronchial-bifurcation.json",
+      "bytes": 1315,
+      "sha256": "b82c99f1194d4a4cf6d3efa2707feaa3d6e3f909e4f1c04fef5c959d1183b481"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-window\\fields-air\\export\\sections\\coronal-bronchial-bifurcation.json",
+      "bytes": 1315,
+      "sha256": "8b74dc527c3663ce8b24a4b573673cf136e2e00d458c3c03a8d8a3387910fc22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-paired-refine\\fields-air\\export\\sections\\coronal-bronchial-bifurcation.json",
+      "bytes": 1318,
+      "sha256": "b60a13d9f7a4c3088f713d5021d8064be97825011d6611f695f71a63c62cf014"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-paired-padding3\\fields-air\\export\\sections\\coronal-bronchial-bifurcation.json",
+      "bytes": 1315,
+      "sha256": "36196e600690457d651ac87643601b5a364f81685bb18104cd7d7deac4aa6804"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave68\\rt-cutaways-multiscale-r2\\airway-carina-paired\\fields-air\\export\\sections\\coronal-bronchial-bifurcation.json",
+      "bytes": 1315,
+      "sha256": "da35df3611e9db9f31c6a8cf7bfa51274f0cde481a0b6b4cc2c00022eae1a5c0"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}
